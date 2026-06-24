@@ -2,8 +2,6 @@
 
 A modern, responsive, and lightweight web application built with Vanilla JavaScript, HTML5, and CSS3 that handles standard unit conversions and real-time currency exchanges.
 
-live Demo : https://vamsi-raju-oleti.github.io/unit---currency-converter/
-
 ## Features
 * **Unit Converter**: Supports Length, Weight, Temperature, Time, and Speed conversions.
 * **Currency Converter**: Fetches live exchange rates using the Free Exchange Rate API.
@@ -26,7 +24,6 @@ Since this project uses pure HTML, CSS, and JS, no complex build tools are requi
 
 
 ## Folder Structure
-created by Vamsi Raju Oleti
 ```text
 unit-currency-converter/
 │
